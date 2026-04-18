@@ -21,7 +21,7 @@
 		<PackageReference Include="Corsinvest.ProxmoxVE.Api.Shared" Version="8.4.0" />
 		<PackageReference Include="Docker.DotNet" Version="3.125.15" />
 		<PackageReference Include="Fido2" Version="4.0.0-beta.16" />
-		<PackageReference Include="MailKit" Version="4.12.1" />
+		<PackageReference Include="MailKit" Version="4.16.0" />
 		<PackageReference Include="Markdig" Version="0.41.2" />
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="9.0.5" />
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.MicrosoftAccount" Version="9.0.5" />
